@@ -1,0 +1,47 @@
+{
+  "name": "Braidz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "GBrD",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "BRAIDZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Mix"
+    },
+    {
+      "parameter": 4,
+      "label": "Body"
+    },
+    {
+      "parameter": 8,
+      "label": "Edge"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 12,
+      "label": "Space"
+    },
+    {
+      "parameter": 13,
+      "label": "Time"
+    },
+    {
+      "parameter": 14,
+      "label": "Rcp C"
+    }
+  ],
+  "file32": "VST/braidz-arm32.so",
+  "file64": "VST/braidz-arm64.so",
+  "description": "Three parallel audio paths with a recipe Blender",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

@@ -1,0 +1,26 @@
+build/
+dist/
+release/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+
+skins/
+
+# Release exclusions
+build*/
+dist/
+release/
+skins/
+backup*/
+_backup*/
+archive/
+*.log
+*.blend1
+__pycache__/
+**/DESIGN.md
+**/HANDOFF.md
+**/[Hh][Aa][Nn][Dd][Bb][Oo][Oo][Kk]*.md
+*.wav
+!Content/IRs/*.wav
